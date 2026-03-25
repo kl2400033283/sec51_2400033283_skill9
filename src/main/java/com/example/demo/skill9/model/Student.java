@@ -1,4 +1,4 @@
-package com.example.demo.model;
+package com.example.demo.skill9.model;
 
 public class Student {
 
@@ -12,7 +12,6 @@ public class Student {
         this.department = department;
     }
 
-    // Getters
     public int getId() { return id; }
     public String getName() { return name; }
     public String getDepartment() { return department; }

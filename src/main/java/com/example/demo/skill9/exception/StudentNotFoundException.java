@@ -1,4 +1,4 @@
-package com.example.skill9.exception;
+package com.example.demo.skill9.exception;
 
 public class StudentNotFoundException extends RuntimeException {
 
